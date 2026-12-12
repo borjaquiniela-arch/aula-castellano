@@ -1,6 +1,6 @@
 // Guarda el aula en el aparato para abrirla rápido y sin internet.
 // Al publicar una versión nueva, cambia el número de CACHE.
-const CACHE = 'aula-v1';
+const CACHE = 'aula-v2';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
